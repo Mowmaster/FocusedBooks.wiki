@@ -2,6 +2,15 @@
 # 1.19+
 
 <details open>
+<summary> Getting Started </summary>
+
+* [[Crafting]]
+* [[Enchanting]]
+* [[ToolTips Explained]]
+
+</details>
+
+<details>
 <summary> NBT Tag Modifications</summary>
 
 * [[Cover Color]]
@@ -16,3 +25,4 @@
 * [[Enchant Level Max]]
 
 </details>
+
